@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Clinica_Veterinaria" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/green_500</item>
+        <item name="android:colorPrimaryDark">@color/green_700</item>
+        <item name="android:colorAccent">@color/amber_500</item>
+        <item name="android:statusBarColor">@color/green_700</item>
+    </style>
+</resources>
